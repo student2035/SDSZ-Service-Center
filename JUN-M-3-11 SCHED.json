@@ -1,0 +1,13 @@
+{
+  "week": "YYYY-MM-DD",
+  "updatedAt": "YYYY-MM-DD",
+  "days": {
+    "Monday": [],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [],
+    "Friday": [],
+    "Saturday": [],
+    "Sunday": []
+  }
+}
